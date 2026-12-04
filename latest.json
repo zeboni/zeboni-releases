@@ -1,7 +1,7 @@
 {
- "versionCode": 60,
- "versionName": "1.0.49",
- "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.49/zeboni-1.0.49.apk",
- "sha256": "4c5fdf2ced63363b17f044ce25dd40ca3ee0837e4f907f06f009225d520a6055",
- "notes": "تحويل الجهاز من مفتاح رئيسي لمفتاح رئيسي تاني بقى بيعرض شاشة المسح الأول (تصدير، تأكيد، وبعدين مسح) بدل ما يفتح بيانات المحل القديم على المفتاح الجديد؛ ونفس الحماية لتحويل مفتاح فرعي لمفتاح تاني لعميل مختلف"
+ "versionCode": 61,
+ "versionName": "1.0.50",
+ "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.50/zeboni-1.0.50.apk",
+ "sha256": "c448d8688b590261c2c07ff6d4bcee70f677d00ed5f4dec8379e753d6475edd8",
+ "notes": "زر مزامنة كل الأجهزة من الجهاز الرئيسي، وإظهار الفواتير التي لم تصل بعد على الجهاز الفرعي، وخدمة تشغيل في الخلفية للجهاز الفرعي، ونسخة محلية يومية للفرعي، وتنبيه عند تأخر نسخة Drive، وخيار Drive لكل مفتاح مستقل."
 }
