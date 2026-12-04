@@ -1,7 +1,7 @@
 {
- "versionCode": 51,
- "versionName": "1.0.40",
- "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.40/zeboni-1.0.40.apk",
- "sha256": "e941f64bae4ff915310ca8f22a95de173eb980a7a0268e61f2d75b9990635732",
- "notes": "إصلاحات وتحسينات"
+ "versionCode": 52,
+ "versionName": "1.0.41",
+ "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.41/zeboni-1.0.41.apk",
+ "sha256": "dc49021ea60cf154f3f9249fc0815cb00703d82b4b44777e560c616148515709",
+ "notes": "تحسينات وإصلاحات"
 }
