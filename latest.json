@@ -1,7 +1,7 @@
 {
- "versionCode": 58,
- "versionName": "1.0.47",
- "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.47/zeboni-1.0.47.apk",
- "sha256": "1548ee8b65feb7ead88d383cfe8dc74d0953157ee8a1c19b99a6ebc8c93e2cbd",
- "notes": "كل صف فاتورة بيفتح الفاتورة نفسها (التقارير وكشف الحساب وسجل المرتجعات)، وإصلاح سطر الصف الفاضي، وإصلاح هيدر الشاشة الرئيسية الباهت على الثيمات الفاتحة"
+ "versionCode": 59,
+ "versionName": "1.0.48",
+ "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.48/zeboni-1.0.48.apk",
+ "sha256": "da620e87afdb6e6f1b9b22f934d9564104bdc7a7b9afb9e738421353baed1394",
+ "notes": "أوامر الأجهزة المربوطة: إلغاء الأمر المعلّق من إجراءات الجهاز، والأمر المعلّق ينتهي لوحده بعد 7 أيام وبيبان على صف الجهاز؛ والنص الرمادي (المعطّل) بقى مقروء على كل الثيمات؛ وصفوف حركة المخزون وسجل النشاط بتفتح الفاتورة"
 }
