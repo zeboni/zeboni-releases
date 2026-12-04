@@ -1,7 +1,7 @@
 {
- "versionCode": 62,
- "versionName": "1.0.51",
- "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.51/zeboni-1.0.51.apk",
- "sha256": "5d3e8fb1d9671b03e4547940e4b3d0b40d4511408b8314cac22cb20abc163f2d",
- "notes": "شاشة افتتاحية جديدة متحركة بالعربية والإنجليزية، وصلاحيات لكل مفتاح من الإدارة (السماح بنسخ Google Drive وبخدمة المزامنة في الخلفية)"
+ "versionCode": 63,
+ "versionName": "1.0.52",
+ "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.52/zeboni-1.0.52.apk",
+ "sha256": "7ae664a7863a10d489d70ca881f8d9ead45c47f6d21175a32cc8d3292d1541c3",
+ "notes": "تحسينات"
 }
