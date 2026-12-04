@@ -1,7 +1,7 @@
 {
- "versionCode": 57,
- "versionName": "1.0.46",
- "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.46/zeboni-1.0.46.apk",
- "sha256": "03f1ba47bd73c39629bc5862cc2d3b307a9ebaa4cdf0abf9cbcad6ff738db21d",
- "notes": "أرقام الآجل والمدفوع والرصيد على كارت كل عميل في تقرير العملاء ومع التصدير، شريط التحديث رجع فوق، شاشة بداية جديدة عربي وإنجليزي بدون تقطيع، ولا سبينر قبل فتح التطبيق"
+ "versionCode": 58,
+ "versionName": "1.0.47",
+ "apkUrl": "https://github.com/zeboni/zeboni-releases/releases/download/v1.0.47/zeboni-1.0.47.apk",
+ "sha256": "1548ee8b65feb7ead88d383cfe8dc74d0953157ee8a1c19b99a6ebc8c93e2cbd",
+ "notes": "كل صف فاتورة بيفتح الفاتورة نفسها (التقارير وكشف الحساب وسجل المرتجعات)، وإصلاح سطر الصف الفاضي، وإصلاح هيدر الشاشة الرئيسية الباهت على الثيمات الفاتحة"
 }
